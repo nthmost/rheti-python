@@ -2,9 +2,9 @@
 
 Enneagram RHETI test web application. Administers the 144-question test, stores results, and displays type scores.
 
-## Claude Monitor
+## Claude HUD
 
-**Always keep `~/.claude-monitor/rheti-python.json` updated** during non-trivial tasks.
+**Always keep `~/.claude-hud/rheti-python.json` updated** during non-trivial tasks.
 
 Status file format:
 ```json
